@@ -1,0 +1,6 @@
+num1_adb = float(input("Enter first number: "))
+num2_adb = float(input("Enter second number: "))
+print("Addition:", num1_adb + num2_adb)
+print("Subtraction:", num1_adb - num2_adb)
+print("Multiplication:", num1_adb * num2_adb)
+print("Division:", num1_adb / num2_adb)
